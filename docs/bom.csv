@@ -1,0 +1,14 @@
+﻿References,Value,Quantity,Package,Manufacturer,Part,Notes
+U1,ATtiny85-20PU,1,DIP-8 W7.62mm,Microchip,ATtiny85-20PU,Internal RC oscillator; verify factory clock selection
+D1-D12,GREEN LED 5mm,12,5mm; P2.54mm,Generic,Green LED without internal resistor,Vf around 2.2V; verify brightness at 3-4mA; pin1=K pin2=A
+D13,1N5817,1,DO-41; P10.16mm,Generic,1N5817,Pin1=K pin2=A
+Q1-Q3,BC337,3,TO-92; formed P2.54mm,Generic,BC337,Pin1=C pin2=B pin3=E; verify vendor pinout
+R1-R12,680 ohm,12,DIN0207; 0.25W; P7.62mm,Generic,,5 percent
+R13-R15,2.2k ohm,3,DIN0207; 0.25W; P7.62mm,Generic,,5 percent
+R16-R18,100k ohm,3,DIN0207; 0.25W; P7.62mm,Generic,,5 percent
+R19,10k ohm,1,DIN0207; 0.25W; P7.62mm,Generic,,5 percent
+C1,100nF,1,Disc D5 W2.5; P5.00mm,Generic,,Ceramic; voltage rating >=16V
+C2,10uF 16V,1,Radial D5; P2.00mm,Generic,,Electrolytic; polarized; height <=11mm typical model
+SW1,Momentary pushbutton,1,6x6mm THT,Generic,,Check SW_PUSH_6mm drawing before purchase
+J1,5V power input,1,Pin header 1x02; P2.54mm,Generic,,Pin1=+5V pin2=GND; mating cable required
+J2,AVR ISP,1,Pin header 2x03; P2.54mm,Generic,,Unshrouded; confirm cable orientation
